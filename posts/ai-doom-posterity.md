@@ -98,6 +98,21 @@ Balwit](https://www.palladiummag.com/2024/05/17/my-last-five-years-of-work/),
 Amodei](https://www.yahoo.com/tech/anthropic-ceo-says-agi-marketing-101302256.html),
 2025-01-22
 
+> There will be a smoking crater in the upper-middle class job
+> landscape in less than 36 months.
+>
+> [But he then hedges with] This will be dealt with mostly thanks to
+> bullshit jobs anchored in regulations, so we may cushion the impact.
+
+-- [François
+Fleuret](https://x.com/francoisfleuret/status/2127651728652652656)
+
+> There will be a moment in 2027-28 where a frontier lab MTS drops the
+> cure to the major cancers & diseases, one by one.
+
+-- [Jared Duker
+Lichtman](https://x.com/jdlichtman/status/2130494374492705262)
+
 ## AI notes
 
 * Yudkowsky can't make predictions about what the trajectory to AI
