@@ -113,6 +113,13 @@ Fleuret](https://x.com/francoisfleuret/status/2127651728652652656)
 -- [Jared Duker
 Lichtman](https://x.com/jdlichtman/status/2130494374492705262)
 
+> We also predict a 35-65% chance that Top-Expert-Dominating AI
+> (TED-AI), AIs that can automate all white-collar work, will arrive
+> before 2028
+
+-- [Thomas Larsen et
+al.](https://www.lesswrong.com/posts/f9PajMLmBYzmWzyDv/q3-5-timelines-update-looks-like-the-intelligence-explosion)
+
 ## AI notes
 
 * Yudkowsky can't make predictions about what the trajectory to AI
